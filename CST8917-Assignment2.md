@@ -59,12 +59,3 @@ The Azure services that will be compared:
 | Azure Event Hubs | Event Hubs is a fully managed, real-time data ingestion service that’s simple, trusted, and scalable | Connect with Kafka, ingest millions of events, real-time processing | Integrates with Kafka ecosystem and Azure services | Application Insights, Log Analytics, Azure Monitor | Basic, Standard, Premium, Dedicated Tier pay-as-you-go for throughput unit, processing unit or capacity unit | Kafka support, can't autoscale down |
 | Amazon Kinesis Data Streams | Amazon Kinesis Data Streams can collect and process large streams of data records in real time. | Shard-based scaling, High availability, low latency | AWS service integration | Cloud Logging, Cloud Monitoring, Cloudtrace | Standard or Advantage pay as you go | Large AWS ecosystem and mature features, complex management |
 | Pub/Sub | Ingest events for streaming into BigQuery, data lakes or operational databases | Stream analytics and connectors, Simplified streaming ingestion with native integrations | Primarily handles native GCP datastore integrations | Cloud Logging, Cloud Monitoring, Cloudtrace | First 10GB free, after $40 per TB | Cost-effective solution |
-
-``
-Overview – brief description of each service
-Core Features – supported triggers, bindings, messaging/eventing capabilities
-Integration Options – how it works with other cloud services or CI/CD pipelines
-Monitoring & Observability – available tools/logging integrations
-Pricing Model – high-level cost considerations
-Strengths & Weaknesses – from a serverless architecture perspective
-``
